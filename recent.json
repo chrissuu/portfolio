@@ -1,52 +1,52 @@
 {
   "posts": [
     {
+      "title": "cai's theorem",
+      "subtitle": "(seemingly) 2 quantifiers using only 1 quantifier + coins",
+      "date": "2026-12-03",
+      "url": "https://www.chrissuu.com/bleu/2026-12-03-cais-theorem/"
+    },
+    {
+      "title": "lower and upper bounds for matmul",
+      "subtitle": "ramblings on complexity theory (pt 2)",
+      "date": "2026-11-30",
+      "url": "https://www.chrissuu.com/bleu/2026-11-30-changing-fields/"
+    },
+    {
+      "title": "on randomness",
+      "subtitle": "a complexity theory viewpoint of randomness",
+      "date": "2026-10-26",
+      "url": "https://www.chrissuu.com/bleu/2026-10-26-on-randomness/"
+    },
+    {
+      "title": "probabilistic savitch",
+      "subtitle": "prspace(s) is contained in space(s^2)",
+      "date": "2026-10-23",
+      "url": "https://www.chrissuu.com/bleu/2026-10-23-bcp-theorem/"
+    },
+    {
+      "title": "i may have been born 1e8 times",
+      "subtitle": "the anthropic principle",
+      "date": "2026-06-13",
+      "url": "https://www.chrissuu.com/bleu/2026-06-13-anthropic-principle/"
+    },
+    {
+      "title": "the amazing theory of complexity!",
+      "subtitle": "ramblings on complexity theory (pt 1)",
+      "date": "2026-04-02",
+      "url": "https://www.chrissuu.com/bleu/2026-04-02-complexity-theory-layman/"
+    },
+    {
+      "title": "bounded subset sum",
+      "subtitle": "np-complete-like problems",
+      "date": "2026-03-12",
+      "url": "https://www.chrissuu.com/bleu/2026-03-12-bounded-subsetsum/"
+    },
+    {
       "title": "revisiting bin. search",
       "subtitle": "reduction to partitioned boolean array search",
       "date": "2025-12-01",
       "url": "https://www.chrissuu.com/bleu/2025-12-01-bin-search/"
-    },
-    {
-      "title": "toda's theorem",
-      "subtitle": "PH is a subset of P^#SAT",
-      "date": "2025-11-15",
-      "url": "https://www.chrissuu.com/bleu/2025-11-15-todas-theorem/"
-    },
-    {
-      "title": "lean is amazing!",
-      "subtitle": "lean4 propaganda",
-      "date": "2025-10-28",
-      "url": "https://www.chrissuu.com/bleu/2025-10-28-lean/"
-    },
-    {
-      "title": "pre training as bootstrapping",
-      "subtitle": "llm post-training",
-      "date": "2025-10-17",
-      "url": "https://www.chrissuu.com/bleu/2025-10-17-bootstrapping-llm/"
-    },
-    {
-      "title": "your time is taking up my space!",
-      "subtitle": "time travel as a computational resource? (pt 3)",
-      "date": "2025-08-21",
-      "url": "https://www.chrissuu.com/bleu/2025-08-21-pspace-ctc/"
-    },
-    {
-      "title": "closed timelike curve complexity",
-      "subtitle": "time travel as a computational resource? (pt 2)",
-      "date": "2025-08-18",
-      "url": "https://www.chrissuu.com/bleu/2025-08-18-ctc-complexity/"
-    },
-    {
-      "title": "probabilistic grandfather",
-      "subtitle": "time travel as a computational resource? (pt 1)",
-      "date": "2025-08-17",
-      "url": "https://www.chrissuu.com/bleu/2025-08-17-probabilistic-grandfathers/"
-    },
-    {
-      "title": "currying and function templates",
-      "subtitle": "a gentle introduction to functional programming",
-      "date": "2025-03-25",
-      "url": "https://www.chrissuu.com/bleu/2025-03-25-function-templates/"
     }
   ]
 }
